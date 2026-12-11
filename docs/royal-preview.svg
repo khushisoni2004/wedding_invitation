@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">WebMorrow Royal Cinematic Wedding Invitation</title>
+  <desc id="desc">A burgundy and antique gold animated title card for Aarav and Meera.</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#702233"/><stop offset=".7" stop-color="#240c15"/><stop offset="1" stop-color="#120c0d"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="372" rx="4" fill="none" stroke="#c4a165" stroke-opacity=".55"/>
+  <rect x="38" y="38" width="1124" height="344" rx="4" fill="none" stroke="#c4a165" stroke-opacity=".18"/>
+  <g fill="#f0d79b" filter="url(#glow)">
+    <circle cx="150" cy="88" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="980" cy="105" r="2"><animate attributeName="opacity" values="1;.1;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="280" r="1.5"><animate attributeName="opacity" values=".1;1;.1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="310" r="1.5"><animate attributeName="opacity" values="1;.1;1" dur="3.1s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="105" text-anchor="middle" fill="#c4a165" font-family="Georgia,serif" font-size="13" letter-spacing="6">ॐ गणेशाय नमः</text>
+  <text x="600" y="185" text-anchor="middle" fill="#f4e9d5" font-family="Georgia,serif" font-size="62" font-style="italic">Aarav <tspan fill="#c4a165">&amp;</tspan> Meera</text>
+  <text x="600" y="230" text-anchor="middle" fill="#d7c7a8" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">A ROYAL CINEMATIC WEDDING INVITATION</text>
+  <path d="M470 270H550 M650 270H730" stroke="#c4a165" stroke-opacity=".7"/>
+  <text x="600" y="276" text-anchor="middle" fill="#c4a165" font-size="18">✦</text>
+  <text x="600" y="318" text-anchor="middle" fill="#f4e9d5" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">14 FEBRUARY 2027 · ROYAL HERITAGE PALACE · INDORE</text>
+</svg>
